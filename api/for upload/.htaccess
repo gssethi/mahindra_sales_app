@@ -1,0 +1,18 @@
+AddHandler application/x-httpd-alt-php81___lsphp .php
+
+RewriteEngine On
+
+# Force HTTPS (only if SSL is installed for the subdomain)
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Serve existing files/directories as-is
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Route API requests to the PHP front controller
+RewriteRule ^api/ router.php [L,QSA]
+
+# SPA fallback: send all other requests to index.html
+RewriteRule ^ index.html [L]

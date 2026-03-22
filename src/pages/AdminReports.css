@@ -1,0 +1,23 @@
+.admin-reports-page .header-actions {
+  gap: 0.75rem;
+}
+
+.admin-reports-page .back-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 0.5rem;
+  color: #FFFFFF;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.admin-reports-page .back-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+

@@ -1,0 +1,35 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Secrets — never commit
+**/.env
+
+# PHP dependencies (run composer install on the server)
+api/vendor/
+
+# User uploads (not for version control)
+api/uploads/tractors/*
+!api/uploads/tractors/.htaccess
+server/uploads/tractors/*
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

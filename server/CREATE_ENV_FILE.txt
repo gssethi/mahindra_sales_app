@@ -1,0 +1,24 @@
+INSTRUCTIONS TO CREATE .env FILE:
+
+1. In the 'server' folder, create a new file named: .env
+   (Note: The file name starts with a dot, no extension)
+
+2. Copy and paste this content into the file:
+
+PORT=3001
+
+DB_HOST=localhost
+DB_PORT=3306
+DB_USER=root
+DB_PASSWORD=PUT_YOUR_MYSQL_PASSWORD_HERE
+DB_NAME=mahindra_sales
+
+JWT_SECRET=your-secret-key-change-this-in-production
+
+3. Replace PUT_YOUR_MYSQL_PASSWORD_HERE with your actual MySQL root password
+
+4. Save the file
+
+The file should be located at:
+server/.env
+
